@@ -1,0 +1,51 @@
+.footer {
+
+    padding: 35px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, .08);
+
+    background: #050812;
+
+}
+
+.footer-content {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.footer h2 {
+
+    font-size: 30px;
+
+    font-weight: 900;
+
+}
+
+.footer span {
+
+    color: #06b6d4;
+
+}
+
+.footer p {
+
+    color: #9ca3af;
+
+}
+
+@media(max-width:768px) {
+
+    .footer-content {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+}

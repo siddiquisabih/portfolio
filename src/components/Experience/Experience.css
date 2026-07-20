@@ -1,0 +1,174 @@
+.timeline {
+
+    position: relative;
+
+    margin-top: 80px;
+
+}
+
+.timeline::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 0;
+
+    transform: translateX(-50%);
+
+    width: 4px;
+
+    height: 100%;
+
+    background: linear-gradient(#06b6d4, #8b5cf6);
+
+}
+
+.timeline-item {
+
+    width: 50%;
+
+    padding: 20px 50px;
+
+    position: relative;
+
+}
+
+.timeline-item.left {
+
+    left: 0;
+
+}
+
+.timeline-item.right {
+
+    left: 50%;
+
+}
+
+.timeline-card {
+
+    background: #101827;
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    transition: .35s;
+
+}
+
+.timeline-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #06b6d4;
+
+}
+
+.timeline-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 45px;
+
+    width: 18px;
+
+    height: 18px;
+
+    background: #06b6d4;
+
+    border-radius: 50%;
+
+}
+
+.left .timeline-card::before {
+
+    right: -60px;
+
+}
+
+.right .timeline-card::before {
+
+    left: -60px;
+
+}
+
+.year {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    background: #06b6d420;
+
+    color: #06b6d4;
+
+    border-radius: 30px;
+
+    margin-bottom: 18px;
+
+    font-size: 14px;
+
+}
+
+.timeline-card h3 {
+
+    font-size: 26px;
+
+    margin-bottom: 8px;
+
+}
+
+.timeline-card h4 {
+
+    color: #8b5cf6;
+
+    margin-bottom: 20px;
+
+}
+
+.timeline-card p {
+
+    line-height: 30px;
+
+    color: #9ca3af;
+
+}
+
+@media(max-width:992px) {
+
+    .timeline::before {
+
+        left: 18px;
+
+    }
+
+    .timeline-item {
+
+        width: 100%;
+
+        left: 0 !important;
+
+        padding-left: 60px;
+
+        padding-right: 0;
+
+        margin-bottom: 35px;
+
+    }
+
+    .left .timeline-card::before,
+    .right .timeline-card::before {
+
+        left: -51px;
+
+    }
+
+}
