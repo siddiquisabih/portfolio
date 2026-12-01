@@ -54,9 +54,9 @@ export default function Navbar() {
 
         </ul>
 
-        <a href="/resume.pdf" download className="nav-btn">
+        {/* <a href="/resume.pdf" download className="nav-btn">
           Resume
-        </a>
+        </a> */}
 
         <div
           className="menu-btn"

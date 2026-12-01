@@ -7,9 +7,15 @@ import {
   FaDownload,
   FaGithub,
   FaLinkedin,
+  FaMicrosoft,
+  FaSkype,
 } from "react-icons/fa";
+import { Activity } from "react";
+import { BiBattery, BiCheck, BiCoffee, BiCreditCard, BiTrendingUp } from "react-icons/bi";
 
 export default function Hero() {
+
+  const activeDeviceApp = "jbiq"
   return (
     <section id="home" className="hero">
 
@@ -26,13 +32,11 @@ export default function Hero() {
         >
 
           <span className="hero-tag">
-            Full Stack Developer
+            Software Engineer
           </span>
 
           <h1>
-
             Hi, I'm
-
             <span className="gradient">
               Sabih Siddiqui
             </span>
@@ -43,15 +47,15 @@ export default function Hero() {
 
             <TypeAnimation
               sequence={[
-                "Flutter Developer",
+                "Frontend Developer",
                 1800,
-                "React Developer",
+                "Backend Developer",
                 1800,
-                ".NET Developer",
+                "Mobile App Developer",
+                1800,
+                "Web App Developer",
                 1800,
                 "Team Lead",
-                1800,
-                "Backend Engineer",
                 1800,
               ]}
               speed={45}
@@ -94,57 +98,27 @@ export default function Hero() {
 
           <div className="hero-social">
 
-            <a href="#">
+            <a href="https://github.com/siddiquisabih">
               <FaGithub />
             </a>
 
-            <a href="#">
+            <a href="https://www.linkedin.com/in/sabih-siddiqui-636018165/">
               <FaLinkedin />
             </a>
 
-          </div>
-
-        </motion.div>
-
-        <motion.div
-          className="hero-right"
-          initial={{ opacity: 0, x: 80 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1 }}
-        >
-
-          <motion.img
-            animate={{
-              y: [0, -20, 0],
-            }}
-            transition={{
-              repeat: Infinity,
-              duration: 4,
-            }}
-            src="/images/developer.png"
-            alt=""
-          />
-
-          <div className="floating-card one">
-
-            <h3>8+</h3>
-
-            <span>Years Experience</span>
-
-          </div>
-
-          <div className="floating-card two">
-
-            <h3>20+</h3>
-
-            <span>Projects</span>
 
           </div>
 
         </motion.div>
+
+
+        <div>send here</div>
 
       </div>
 
-    </section>
+
+
+
+    </section >
   );
 }

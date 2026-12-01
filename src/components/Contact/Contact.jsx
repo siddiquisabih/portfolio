@@ -7,6 +7,7 @@ import {
   FaGithub,
   FaLinkedin,
   FaPaperPlane,
+  FaMicrosoft,
 } from "react-icons/fa";
 
 export default function Contact() {
@@ -40,7 +41,7 @@ export default function Contact() {
 
                 <h3>Email</h3>
 
-                <span>youremail@gmail.com</span>
+                <span>siddiquisabih94@gmail.com</span>
 
               </div>
 
@@ -54,7 +55,7 @@ export default function Contact() {
 
                 <h3>Phone</h3>
 
-                <span>+92 XXX XXXXXXX</span>
+                <span>+92 333 2117712</span>
 
               </div>
 
@@ -62,13 +63,13 @@ export default function Contact() {
 
             <div className="info-card">
 
-              <FaMapMarkerAlt className="info-icon" />
+              <FaMicrosoft className="info-icon" />
 
               <div>
 
-                <h3>Location</h3>
+                <h3>Microsoft Teams</h3>
 
-                <span>Pakistan</span>
+                <span>sabihsiddi@outlook.com</span>
 
               </div>
 
@@ -76,11 +77,11 @@ export default function Contact() {
 
             <div className="social-links">
 
-              <a href="#">
+              <a href="https://github.com/siddiquisabih">
                 <FaGithub />
               </a>
 
-              <a href="#">
+              <a href="https://www.linkedin.com/in/sabih-siddiqui-636018165/">
                 <FaLinkedin />
               </a>
 

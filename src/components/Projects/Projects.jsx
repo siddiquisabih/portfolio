@@ -2,43 +2,54 @@ import "./Projects.css";
 import { motion } from "framer-motion";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
+
+import crownOneImage from "../../assets/projects/crownone.jpeg"
+
+import publicedgeImage from "../../assets/projects/publicedge.png"
+import alloutImage from "../../assets/projects/allout.webp"
+import jewelleryboxImage from "../../assets/projects/jewellerybox.png"
+import martshopImage from "../../assets/projects/martshop.png"
+import plantationImage from "../../assets/projects/asd.webp"
+
+
 const projects = [
   {
-    title: "Fix Guru",
-    image: "/images/projects/fixguru.png",
-    tech: ["Flutter", ".NET", "SQL"],
-    desc: "Home services platform with Customer, Technician & Admin Panels.",
+    title: "Crown One",
+    image: crownOneImage,
+    tech: ["React Native", ".NET", "SQL"],
+    desc: "Services platform for Mechanics, Technicians & Dealers.",
   },
   {
-    title: "Rider Pro",
-    image: "/images/projects/riderpro.png",
-    tech: ["Flutter", "Firebase"],
-    desc: "Delivery application with live tracking and notifications.",
+    title: "Public Edge",
+    image: publicedgeImage,
+    tech: ["Ionic", "Node js"],
+    desc: "Manage internal process of an organization.",
   },
   {
-    title: "Blood Bank",
-    image: "/images/projects/bloodbank.png",
-    tech: ["React", ".NET"],
-    desc: "Blood donation management system.",
+    title: "Allout",
+    image: alloutImage,
+    tech: ["React Native", "Node js"],
+    desc: "Food delivery application.",
   },
   {
-    title: "Wardrobe POS",
-    image: "/images/projects/wardrobe.png",
-    tech: ["React", "Node"],
-    desc: "Inventory & POS management system.",
+    title: "Jewellery Box",
+    image: jewelleryboxImage,
+    tech: ["Electron Js", ".Net", "SQL"],
+    desc: "POS system for Jewellery showroom.",
   },
   {
-    title: "Crown Check",
-    image: "/images/projects/crowncheck.png",
-    tech: ["Flutter", ".NET"],
-    desc: "Attendance & employee verification platform.",
+    title: "Mart Shop",
+    image: martshopImage,
+    tech: ["Flutter", "Node Js", "MongoDB"],
+    desc: "Grocery shopping application",
   },
   {
-    title: "Fujairah Police",
-    image: "/images/projects/police.png",
-    tech: ["Flutter", ".NET"],
-    desc: "Government mobile application.",
+    title: "Plantation",
+    image: plantationImage,
+    tech: ["Flutter", ".Net", "SQL"],
+    desc: "Focus on tree plantation, monitoring, and care",
   },
+
 ];
 
 export default function Projects() {

@@ -3,25 +3,32 @@ import { motion } from "framer-motion";
 
 const experience = [
   {
-    year: "2023 - Present",
-    company: "Passu Technologies",
-    role: "Team Lead / Senior Full Stack Developer",
+    year: "2025 - Present",
+    company: "Stealth Startup",
+    role: "Senior Backend Developer",
     desc:
-      "Leading development of enterprise mobile & web applications using Flutter, React.js, .NET Core and Microservices.",
+      "Building scalable, secure, and high-performance backend systems with expertise in API development, database architecture, and server-side engineering.",
   },
   {
-    year: "2022 - 2023",
-    company: "Full Stack Developer",
-    role: ".NET & Flutter Developer",
+    year: "2020 - 2025",
+    company: "Crown Group",
+    role: "Full Stack Developer",
     desc:
-      "Developed scalable APIs, Admin Panels and Mobile Applications for international clients.",
+      "Developing end-to-end digital solutions across mobile, web, and backend, building scalable applications with seamless user experiences and robust system architecture.",
   },
   {
-    year: "2020 - 2022",
-    company: "Software Engineer",
-    role: "Flutter Developer",
+    year: "2019 - 2020",
+    company: "A2Z Creatorz",
+    role: "Application Developer",
     desc:
-      "Built cross-platform mobile apps with Firebase, REST APIs and modern UI/UX.",
+      "Building high-performance, user-friendly mobile applications with modern technologies, intuitive interfaces, and seamless functionality across platforms.",
+  },
+  {
+    year: "2016 - 2018",
+    company: "Texpo",
+    role: "App Developer",
+    desc:
+      "Designing, developing, and maintaining reliable, scalable applications with a focus on clean code, performance, and seamless user experiences.",
   },
 ];
 export default function Experience() {
