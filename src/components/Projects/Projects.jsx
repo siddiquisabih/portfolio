@@ -3,7 +3,7 @@ import "./Projects.css";
 import { motion } from "framer-motion";
 
 import crownOneImage from "../../assets/projects/crownone.jpeg";
-import publicedgeImage from "../../assets/projects/publicedge.png";
+import publicedgeImage from "../../assets/projects/publicEdge.png";
 import alloutImage from "../../assets/projects/allout.webp";
 import jewelleryboxImage from "../../assets/projects/jewellerybox.png";
 import martshopImage from "../../assets/projects/martshop.png";
