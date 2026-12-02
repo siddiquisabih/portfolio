@@ -91,7 +91,7 @@ export default function Hero() {
               View Projects
               <FaArrowRight />
             </Link>
-
+            {/* 
             <a
               href="/resume.pdf"
               download
@@ -99,7 +99,7 @@ export default function Hero() {
             >
               <FaDownload />
               Resume
-            </a>
+            </a> */}
 
           </div>
 
