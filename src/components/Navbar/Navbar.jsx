@@ -31,7 +31,7 @@ export default function Navbar() {
       <div className="container nav-wrapper">
 
         <div className="logo">
-          Sabih<span>.</span>
+          Sabih Siddiqui<span>.</span>
         </div>
 
         <ul className={menu ? "nav-links open" : "nav-links"}>
